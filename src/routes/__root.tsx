@@ -11,6 +11,8 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { FilmGrain } from "../components/site/FilmGrain";
+import { SiteHeader } from "../components/site/SiteHeader";
 
 function NotFoundComponent() {
   return (
@@ -77,14 +79,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "The Radiant Chronicle" },
+      {
+        name: "description",
+        content:
+          "A personal archive kept like an old photo album, with the Radiant Atelier — a dress-up game for a beautiful bald muse.",
+      },
+      { name: "author", content: "The Radiant Chronicle" },
+      { name: "theme-color", content: "#f9d8d6" },
+      { property: "og:title", content: "The Radiant Chronicle" },
+      {
+        property: "og:description",
+        content:
+          "A personal archive of small days, and a wardrobe for the muse who holds still for it.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
@@ -119,8 +129,10 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
+      <SiteHeader />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
+      <FilmGrain />
     </QueryClientProvider>
   );
 }
