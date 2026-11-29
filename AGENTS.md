@@ -9,11 +9,11 @@
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
 
-## The Radiant Chronicle (what this app is)
+## Bald American Princess (what this app is)
 
 A personal, editorial-style site in the repo's own stack (TanStack Start + React 19 + Tailwind v4):
 
-- `/` — split-screen hero ("RADIANT" outlined behind the muse; scrolling parts the portrait to reveal the two doors), manifesto, recent days, Atelier teaser.
+- `/` — split-screen hero ("PRINCESS" outlined behind the muse; scrolling parts the portrait to reveal the two doors), manifesto, recent days, Atelier teaser.
 - `/chronicle` — the photo diary. Seed posts live in `src/lib/chronicle.ts`; new posts are added from the page itself.
 - `/atelier` — the dress-up game. The muse is SVG (`src/components/atelier/MuseFigure.tsx`) and every garment is a layered `<g>` in `src/components/atelier/garments.tsx` sharing the same 360 × 660 viewBox. Add a piece by drawing it in that space and registering it in `src/lib/wardrobe.ts`.
 - `/reflection` — about page and guestbook.

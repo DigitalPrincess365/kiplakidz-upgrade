@@ -11,13 +11,13 @@ export const Route = createFileRoute("/")({
   component: Home,
   head: () => ({
     meta: [
-      { title: "The Radiant Chronicle — a personal archive" },
+      { title: "Bald American Princess — a personal archive" },
       {
         name: "description",
         content:
-          "A personal website kept like an old photo album: a chronological feed of small days, and the Radiant Atelier, a dress-up game for a beautiful bald muse.",
+          "A personal website kept like an old photo album: a chronological feed of small days, and the Atelier, a dress-up game for the Bald American Princess.",
       },
-      { property: "og:title", content: "The Radiant Chronicle" },
+      { property: "og:title", content: "Bald American Princess" },
       {
         property: "og:description",
         content:
@@ -30,11 +30,11 @@ export const Route = createFileRoute("/")({
 });
 
 const TEASER_OUTFIT: Outfit = {
-  looks: "petal-slip",
+  looks: "lace-gown",
   layers: null,
-  adornments: "gold-hoops",
-  headwear: "silk-wrap",
-  shoes: "strappy-heels",
+  adornments: "pearl-drops",
+  headwear: "lace-veil",
+  shoes: null,
 };
 
 function Home() {
@@ -116,8 +116,8 @@ function Home() {
               <p className="label text-obsidian/40">The Atelier</p>
               <h2 className="display mt-4 text-[clamp(2.2rem,4.5vw,3.8rem)]">Dress the muse.</h2>
               <p className="mt-6 max-w-md leading-relaxed text-obsidian/70">
-                Four complete looks, two layers, gold and pearl. Choose a piece and it materialises
-                onto her in a soft blur — then decide what she keeps.
+                Satin and lace, sweetheart necklines, gold and pearl. Choose a piece and it
+                materialises onto her in a soft blur — then decide what she keeps.
               </p>
               <Link
                 to="/atelier"

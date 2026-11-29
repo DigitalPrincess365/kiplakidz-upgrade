@@ -79,15 +79,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "The Radiant Chronicle" },
+      { title: "Bald American Princess" },
       {
         name: "description",
         content:
-          "A personal archive kept like an old photo album, with the Radiant Atelier — a dress-up game for a beautiful bald muse.",
+          "A personal archive kept like an old photo album, with the Atelier — a dress-up game for the Bald American Princess.",
       },
-      { name: "author", content: "The Radiant Chronicle" },
+      { name: "author", content: "Bald American Princess" },
       { name: "theme-color", content: "#f9d8d6" },
-      { property: "og:title", content: "The Radiant Chronicle" },
+      { property: "og:title", content: "Bald American Princess" },
       {
         property: "og:description",
         content:

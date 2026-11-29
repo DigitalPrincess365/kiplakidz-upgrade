@@ -4,11 +4,11 @@ import { MuseFigure } from "@/components/atelier/MuseFigure";
 import type { Outfit } from "@/lib/wardrobe";
 
 const HERO_OUTFIT: Outfit = {
-  looks: "obsidian-tailoring",
+  looks: "noir-peplum",
   layers: null,
   adornments: "pearl-strand",
   headwear: null,
-  shoes: "strappy-heels",
+  shoes: "satin-slippers",
 };
 
 function PortraitPanel() {
@@ -19,10 +19,10 @@ function PortraitPanel() {
       <div className="absolute top-[11%] left-1/2 h-[74vh] w-[74vh] -translate-x-1/2 rounded-full border border-obsidian/10" />
       <div aria-hidden="true" className="absolute inset-x-0 top-[30%] flex justify-center">
         <span
-          className="display text-[clamp(3rem,19.5vw,20rem)] leading-none whitespace-nowrap text-transparent"
+          className="display text-[clamp(2.6rem,17vw,17rem)] leading-none whitespace-nowrap text-transparent"
           style={{ WebkitTextStroke: "1px rgba(17,17,17,0.3)" }}
         >
-          RADIANT
+          PRINCESS
         </span>
       </div>
       <div className="absolute inset-x-0 top-[12%] bottom-0 flex items-end justify-center">
@@ -69,7 +69,7 @@ export function HeroSplit() {
   return (
     <section ref={ref} style={{ "--p": 0 } as CSSProperties} className="relative h-[190vh]">
       <div className="sticky top-0 h-screen overflow-hidden bg-petal-soft">
-        <h1 className="sr-only">The Radiant Chronicle — a personal archive</h1>
+        <h1 className="sr-only">Bald American Princess — a personal archive</h1>
 
         {/* the two doors, revealed as the portrait parts */}
         <div className="absolute inset-0 grid grid-rows-2 md:grid-cols-2 md:grid-rows-1">

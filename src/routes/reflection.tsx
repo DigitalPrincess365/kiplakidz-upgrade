@@ -17,7 +17,7 @@ export const Route = createFileRoute("/reflection")({
           "Why this site exists: a note on keeping a diary in public, the muse behind the Atelier, and a place to leave a note of your own.",
       },
       { property: "og:title", content: "The Reflection" },
-      { property: "og:description", content: "The why behind The Radiant Chronicle." },
+      { property: "og:description", content: "The why behind Bald American Princess." },
       { property: "og:type", content: "website" },
     ],
   }),
@@ -26,9 +26,9 @@ export const Route = createFileRoute("/reflection")({
 const REFLECTION_OUTFIT: Outfit = {
   looks: "corset-pleats",
   layers: null,
-  adornments: "gold-hoops",
+  adornments: "pearl-drops",
   headwear: null,
-  shoes: "strappy-heels",
+  shoes: "satin-slippers",
 };
 
 type Note = { id: string; name: string; message: string; date: string };

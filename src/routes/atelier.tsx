@@ -16,13 +16,13 @@ export const Route = createFileRoute("/atelier")({
   component: Atelier,
   head: () => ({
     meta: [
-      { title: "The Radiant Atelier — dress the muse" },
+      { title: "The Atelier — dress the muse" },
       {
         name: "description",
         content:
-          "A dress-up game with a beautiful medium-darkskin bald muse: four looks, two layers, gold and pearl, chosen one piece at a time.",
+          "A dress-up game for the Bald American Princess: satin, lace and sweetheart necklines, chosen one piece at a time.",
       },
-      { property: "og:title", content: "The Radiant Atelier" },
+      { property: "og:title", content: "The Atelier" },
       { property: "og:description", content: "A wardrobe for the muse who holds still for it." },
       { property: "og:type", content: "website" },
     ],
@@ -59,7 +59,7 @@ function Atelier() {
         <div className="relative z-10 bg-white px-6 pt-10 pb-16 md:px-12 md:pt-16">
           <Reveal>
             <p className="label text-obsidian/40">View B — The Game</p>
-            <h1 className="display mt-4 text-[clamp(2.4rem,5vw,4rem)]">The Radiant Atelier</h1>
+            <h1 className="display mt-4 text-[clamp(2.4rem,5vw,4rem)]">The Atelier</h1>
             <p className="mt-5 max-w-md leading-relaxed text-obsidian/65">
               She stands still. You choose. Each piece materialises in a soft blur — no snapping, no
               strings.

@@ -16,9 +16,9 @@ export function SiteFooter() {
           <div>
             <p className="label text-obsidian/40">Elsewhere</p>
             <ul className="mt-4 space-y-2 text-sm text-obsidian/70">
-              <li>Instagram — @radiant.chronicle</li>
-              <li>Are.na — radiant</li>
-              <li>Letterboxd — radiant</li>
+              <li>Instagram — @baldamericanprincess</li>
+              <li>Are.na — princess</li>
+              <li>Letterboxd — princess</li>
             </ul>
           </div>
           <div>
@@ -44,7 +44,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-14 flex flex-col gap-2 border-t border-obsidian/10 pt-6 pb-10 text-[0.7rem] tracking-wide text-obsidian/40 sm:flex-row sm:justify-between">
-          <span>© {new Date().getFullYear()} The Radiant Chronicle</span>
+          <span>© {new Date().getFullYear()} Bald American Princess</span>
           <span>Kept slowly, in soft pink and black</span>
         </div>
 
